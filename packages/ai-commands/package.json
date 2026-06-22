@@ -17,7 +17,7 @@
     "openai": "^4.20.1"
   },
   "devDependencies": {
-    "@babel/core": "^7.23.6",
+    "@babel/core": "^7.29.6",
     "@babel/preset-env": "^7.23.6",
     "@jest/globals": "^29.7.0",
     "@types/common-tags": "^1.8.4",
